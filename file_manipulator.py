@@ -97,5 +97,3 @@ elif sys.argv[1] == "replace-string":
     contents = read_file(sys.argv[2])
     new_contents = contents.replace(sys.argv[3], sys.argv[4])
     write_file(new_contents, sys.argv[2])
-        
-
